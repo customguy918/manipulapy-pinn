@@ -1,7 +1,13 @@
+## For RSI Auditors
+
+manipulapy-pinn implements physics-informed neural networks for robot manipulators on top of ManipulaPy's differentiable kinematics and dynamics. It exists to explore learning forward dynamics, inverse kinematics, and whole trajectories by penalising equation-of-motion and forward-kinematics residuals rather than relying only on labelled data.
+
+---
+
 # manipulapy-pinn
 
 Physics-informed neural networks for robot manipulators, built entirely on
-[ManipulaPy](https://github.com/boelnasr/ManipulaPy)'s kinematics, dynamics,
+[ManipulaPy](https://github.com/customguy918/ManipulaPy)'s kinematics, dynamics,
 and (as of v1.4) differentiable backend system. Three tasks:
 
 | Task | What it learns | Physics signal |
@@ -35,7 +41,7 @@ reimplementation.
 ## Install
 
 ```bash
-git clone https://github.com/boelnasr/manipulapy-pinn.git
+git clone https://github.com/customguy918/manipulapy-pinn.git
 cd manipulapy-pinn
 pip install -e ".[dev]"
 ```
@@ -373,15 +379,19 @@ claims made above:
 ## Relationship to ManipulaPy
 
 This package is a downstream consumer of
-[ManipulaPy](https://github.com/boelnasr/ManipulaPy) — it doesn't
+[ManipulaPy](https://github.com/customguy918/ManipulaPy) — it doesn't
 reimplement any kinematics or dynamics, only trains neural surrogates
 against ManipulaPy's own. If you're new to ManipulaPy itself, its
-[`showcase/`](https://github.com/boelnasr/ManipulaPy/tree/main/showcase)
+[`showcase/`](https://github.com/customguy918/ManipulaPy/tree/main/showcase)
 directory and
-[`notebooks/12_differentiable_robotics.ipynb`](https://github.com/boelnasr/ManipulaPy/blob/main/notebooks/12_differentiable_robotics.ipynb)
+[`notebooks/12_differentiable_robotics.ipynb`](https://github.com/customguy918/ManipulaPy/blob/main/notebooks/12_differentiable_robotics.ipynb)
 are the place to start on the differentiable-backend contract this package
 relies on throughout.
 
 ## License
 
 [AGPL-3.0-or-later](LICENSE), matching ManipulaPy.
+
+---
+
+**Maintainer:** Parv Mittal — [parvmittalofficial@gmail.com](mailto:parvmittalofficial@gmail.com) · [LinkedIn](https://www.linkedin.com/in/parv-mittal-innovator/)

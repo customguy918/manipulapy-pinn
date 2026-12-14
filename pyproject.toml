@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Physics-informed neural networks for robot forward dynamics, inverse kinematics, and trajectory optimization, built on ManipulaPy's differentiable kinematics/dynamics."
 readme = "README.md"
 license = { text = "AGPL-3.0-or-later" }
-authors = [{ name = "Mohamed Aboelnasr", email = "aboelnasr1997@gmail.com" }]
+authors = [{ name = "Parv Mittal", email = "parvmittalofficial@gmail.com" }]
 requires-python = ">=3.9"
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -28,8 +28,8 @@ dependencies = [
 dev = ["pytest>=7.0", "pytest-cov"]
 
 [project.urls]
-Homepage = "https://github.com/boelnasr/manipulapy-pinn"
-"Built on" = "https://github.com/boelnasr/ManipulaPy"
+Homepage = "https://github.com/customguy918/manipulapy-pinn"
+"Built on" = "https://github.com/customguy918/ManipulaPy"
 
 [tool.setuptools.packages.find]
 where = ["src"]
